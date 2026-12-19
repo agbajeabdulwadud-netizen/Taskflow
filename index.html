@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow is a simple Kanban board for organising and tracking tasks.">
+    <title>TaskFlow | Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="brand">
+            <h1>TaskFlow</h1>
+            <p>Organise your work. Track your progress.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="task-input-section" aria-labelledby="add-task-heading">
+            <h2 id="add-task-heading">Add a New Task</h2>
+            <form id="task-form">
+                <label class="visually-hidden" for="task-title">Task title</label>
+                <input type="text" id="task-title" name="task-title" placeholder="Enter your task...">
+
+                <label class="visually-hidden" for="task-priority">Task priority</label>
+                <select id="task-priority" name="task-priority">
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+
+                <!-- Static layout milestone: JavaScript task creation comes later. -->
+                <button type="button" id="add-task-button">Add Task</button>
+            </form>
+        </section>
+
+        <section class="kanban-board" aria-label="Kanban board">
+            <div class="column">
+                <h2>To Do <span class="task-count">(3)</span></h2>
+                <article class="task-card">
+                    <h3 class="task-title">Study HTML</h3>
+                    <span class="priority priority-high">High</span>
+                    <p>Due: Dec 22, 2026</p>
+                </article>
+                <article class="task-card">
+                    <h3 class="task-title">Practise CSS Grid</h3>
+                    <span class="priority priority-medium">Medium</span>
+                    <p>Due: Dec 24, 2026</p>
+                </article>
+                <article class="task-card">
+                    <h3 class="task-title">Read JavaScript notes</h3>
+                    <span class="priority priority-low">Low</span>
+                    <p>Due: Dec 26, 2026</p>
+                </article>
+            </div>
+
+            <div class="column">
+                <h2>In Progress <span class="task-count">(2)</span></h2>
+                <article class="task-card">
+                    <h3 class="task-title">Build Portfolio</h3>
+                    <span class="priority priority-high">High</span>
+                    <p>Due: Dec 23, 2026</p>
+                </article>
+                <article class="task-card">
+                    <h3 class="task-title">Learn JavaScript Functions</h3>
+                    <span class="priority priority-medium">Medium</span>
+                    <p>Due: Dec 25, 2026</p>
+                </article>
+            </div>
+
+            <div class="column">
+                <h2>Done <span class="task-count">(1)</span></h2>
+                <article class="task-card">
+                    <h3 class="task-title">Create GitHub Account</h3>
+                    <span class="priority priority-low">Low</span>
+                    <p>Due: Dec 18, 2026</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
