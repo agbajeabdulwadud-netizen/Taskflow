@@ -20,7 +20,13 @@
             <h2 id="add-task-heading">Add a New Task</h2>
             <form id="task-form">
                 <label class="visually-hidden" for="task-title">Task title</label>
-                <input type="text" id="task-title" name="task-title" placeholder="Enter your task...">
+                <input
+                    type="text"
+                    id="task-title"
+                    name="task-title"
+                    placeholder="Enter your task..."
+                    autocomplete="off"
+                >
 
                 <label class="visually-hidden" for="task-priority">Task priority</label>
                 <select id="task-priority" name="task-priority">
@@ -29,52 +35,21 @@
                     <option value="high">High Priority</option>
                 </select>
 
-                <!-- Static layout milestone: JavaScript task creation comes later. -->
-                <button type="button" id="add-task-button">Add Task</button>
+                <button type="submit" id="add-task-button">Add Task</button>
             </form>
         </section>
 
         <section class="kanban-board" aria-label="Kanban board">
-            <div class="column">
-                <h2>To Do <span class="task-count">(3)</span></h2>
-                <article class="task-card">
-                    <h3 class="task-title">Study HTML</h3>
-                    <span class="priority priority-high">High</span>
-                    <p>Due: Dec 22, 2026</p>
-                </article>
-                <article class="task-card">
-                    <h3 class="task-title">Practise CSS Grid</h3>
-                    <span class="priority priority-medium">Medium</span>
-                    <p>Due: Dec 24, 2026</p>
-                </article>
-                <article class="task-card">
-                    <h3 class="task-title">Read JavaScript notes</h3>
-                    <span class="priority priority-low">Low</span>
-                    <p>Due: Dec 26, 2026</p>
-                </article>
+            <div class="column" id="todo-column">
+                <h2>To Do (<span id="todo-count" class="task-count">0</span>)</h2>
             </div>
 
-            <div class="column">
-                <h2>In Progress <span class="task-count">(2)</span></h2>
-                <article class="task-card">
-                    <h3 class="task-title">Build Portfolio</h3>
-                    <span class="priority priority-high">High</span>
-                    <p>Due: Dec 23, 2026</p>
-                </article>
-                <article class="task-card">
-                    <h3 class="task-title">Learn JavaScript Functions</h3>
-                    <span class="priority priority-medium">Medium</span>
-                    <p>Due: Dec 25, 2026</p>
-                </article>
+            <div class="column" id="doing-column">
+                <h2>In Progress (<span id="doing-count" class="task-count">0</span>)</h2>
             </div>
 
-            <div class="column">
-                <h2>Done <span class="task-count">(1)</span></h2>
-                <article class="task-card">
-                    <h3 class="task-title">Create GitHub Account</h3>
-                    <span class="priority priority-low">Low</span>
-                    <p>Due: Dec 18, 2026</p>
-                </article>
+            <div class="column" id="done-column">
+                <h2>Done (<span id="done-count" class="task-count">0</span>)</h2>
             </div>
         </section>
     </main>
