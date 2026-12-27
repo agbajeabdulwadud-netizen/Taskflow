@@ -63,6 +63,7 @@ body {
 
 #task-form input,
 #task-form select {
+    min-height: 44px;
     padding: 12px;
     border: 1px solid #ddd;
     border-radius: 7px;
@@ -77,6 +78,7 @@ body {
 }
 
 #task-form button {
+    min-height: 44px;
     background-color: var(--primary-color);
     color: #fff;
     border: none;
@@ -91,10 +93,10 @@ body {
     filter: brightness(0.92);
 }
 
-#task-form button:focus-visible,
-#task-form input:focus-visible,
-#task-form select:focus-visible {
-    outline: 3px solid rgba(91, 75, 219, 0.25);
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid rgba(91, 75, 219, 0.3);
     outline-offset: 2px;
 }
 
@@ -133,12 +135,7 @@ body {
 .task-title {
     font-size: 15px;
     margin-bottom: 10px;
-}
-
-.task-card p {
-    color: var(--muted-color);
-    font-size: 12px;
-    margin-top: 10px;
+    overflow-wrap: anywhere;
 }
 
 .priority {
@@ -162,6 +159,40 @@ body {
 .priority-low {
     background-color: #e0f5e9;
     color: var(--priority-low);
+}
+
+.task-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.task-actions button {
+    min-height: 44px;
+    padding: 8px 10px;
+    border: 1px solid #d8d8e2;
+    border-radius: 6px;
+    background: #fff;
+    color: var(--text-color);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.task-actions button:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.task-actions .delete-task-button {
+    border-color: #f0caca;
+    color: #b42332;
+}
+
+.task-actions .delete-task-button:hover {
+    background: #fff1f1;
+    border-color: #b42332;
+    color: #b42332;
 }
 
 .visually-hidden {
