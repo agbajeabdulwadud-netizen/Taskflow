@@ -5,10 +5,10 @@ A responsive Kanban task board built with HTML, CSS, and vanilla JavaScript as p
 ## Project files
 
 - `index.html` — semantic page structure and task-entry form
-- `style.css` — responsive layout, styling, and priority labels
-- `script.js` — task data, board rendering, task creation, and column counts
+- `style.css` — responsive layout, styling, priority labels, and task action controls
+- `script.js` — task data, dynamic rendering, task creation, moving, editing, deletion, and event delegation
 
-## Current features
+## Features
 
 - Three Kanban columns: To Do, In Progress, and Done
 - Tasks stored as objects in a JavaScript array
@@ -17,7 +17,20 @@ A responsive Kanban task board built with HTML, CSS, and vanilla JavaScript as p
 - Empty task titles are rejected
 - Form submission does not reload the page
 - Column counts update automatically
+- Move tasks one column left or right
+- Delete tasks after a confirmation prompt
+- Event delegation: one board click listener handles dynamically created task buttons
+- Task IDs stored in each card using `data-id`
+- Double-click a task title to edit it (stretch goal)
 - Responsive layout using CSS Grid and Flexbox
+
+## How to use
+
+1. Enter a task title and choose its priority.
+2. Select **Add Task** to place it in the To Do column.
+3. Use **Move right** or **Move left** to change its column.
+4. Select **Delete** and confirm to remove a task.
+5. Double-click a task title to edit it.
 
 ## Run locally
 
@@ -25,10 +38,6 @@ A responsive Kanban task board built with HTML, CSS, and vanilla JavaScript as p
 2. Keep `index.html`, `style.css`, and `script.js` in the same folder.
 3. Open `index.html` in a web browser.
 
-## Current Week 2 progress
+## Data storage
 
-The current implementation supports displaying tasks from the array, adding tasks, and updating column counts. Moving and deleting tasks with event delegation are the next development steps.
-
-## Note
-
-Tasks are currently stored in browser memory. Refreshing the page restores the sample tasks because persistent storage has not yet been added.
+Tasks are currently stored in JavaScript memory. Refreshing the page restores the sample tasks because persistent storage has not been added.
