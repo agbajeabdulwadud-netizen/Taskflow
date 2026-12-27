@@ -7,6 +7,9 @@
     --priority-high: #dc3545;
     --priority-medium: #b7791f;
     --priority-low: #198754;
+    --todo-count-color: #dc3545;
+    --doing-count-color: #f0c419;
+    --done-count-color: #198754;
 }
 
 * {
@@ -116,8 +119,8 @@ select:focus-visible {
 .column h2 {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 12px;
+    justify-content: flex-start;
+    gap: 8px;
     font-size: 17px;
     margin-bottom: 18px;
 }
@@ -127,17 +130,28 @@ select:focus-visible {
     align-items: center;
     justify-content: center;
     flex: 0 0 auto;
-    min-width: 34px;
-    height: 34px;
-    padding: 0 10px;
+    min-width: 30px;
+    height: 30px;
+    padding: 0 9px;
     border-radius: 999px;
-    background: var(--primary-color);
     color: #fff;
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1;
     font-weight: 800;
     font-variant-numeric: tabular-nums;
-    box-shadow: 0 2px 6px rgba(91, 75, 219, 0.24);
+}
+
+#todo-count {
+    background-color: var(--todo-count-color);
+}
+
+#doing-count {
+    background-color: var(--doing-count-color);
+    color: #3d3100;
+}
+
+#done-count {
+    background-color: var(--done-count-color);
 }
 
 .task-card {
