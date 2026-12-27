@@ -7,9 +7,6 @@
     --priority-high: #dc3545;
     --priority-medium: #b7791f;
     --priority-low: #198754;
-    --todo-color: #dc3545;
-    --doing-color: #d99a16;
-    --done-color: #198754;
 }
 
 * {
@@ -114,39 +111,33 @@ select:focus-visible {
     padding: 18px;
     border-radius: 12px;
     min-height: 350px;
-    border-top: 5px solid transparent;
-}
-
-#todo-column {
-    border-top-color: var(--todo-color);
-}
-
-#doing-column {
-    border-top-color: var(--doing-color);
-}
-
-#done-column {
-    border-top-color: var(--done-color);
 }
 
 .column h2 {
     display: flex;
     align-items: center;
-    gap: 8px;
+    justify-content: space-between;
+    gap: 12px;
     font-size: 17px;
     margin-bottom: 18px;
 }
 
-#todo-column h2 {
-    color: #b42332;
-}
-
-#doing-column h2 {
-    color: #946200;
-}
-
-#done-column h2 {
-    color: #137344;
+.task-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background: var(--primary-color);
+    color: #fff;
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    box-shadow: 0 2px 6px rgba(91, 75, 219, 0.24);
 }
 
 .task-card {
