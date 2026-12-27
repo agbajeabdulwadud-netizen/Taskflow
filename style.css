@@ -114,14 +114,30 @@ select:focus-visible {
 }
 
 .column h2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
     font-size: 17px;
     margin-bottom: 18px;
 }
 
 .task-count {
-    color: var(--muted-color);
-    font-size: 14px;
-    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background: var(--primary-color);
+    color: #fff;
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    box-shadow: 0 2px 6px rgba(91, 75, 219, 0.24);
 }
 
 .task-card {
